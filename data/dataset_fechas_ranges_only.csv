@@ -1,0 +1,78 @@
+﻿message,start_date,end_date,temporal_text,parse_type,confidence,count,date_consulted
+"¡Hola! Quiero más información quisiera por 1 semana, cuanto seria
+Del 17 de enero al 24 de enero 
+Mi nombre es Susana 
+Desde ya muchas gracias",2026-01-17,2026-01-24,del 17 de enero al 24 de enero,day_month_range,high,1,11/01/2026 11:06
+"Hola buenas tardes quisiera alquilar un auto del 01 al 04 de febrero y quisiera saber cuánto valdría el alquiler aprox, tendría que ser con baúl el auto",2026-02-01,2026-02-04,del 01 al 04 de febrero,day_day_month_range,high,1,12/01/2026 20:00
+"Hola que tal buenos días , quisiera información para poder alquilar un auto del 3 al 9 de febrero",2026-02-03,2026-02-09,del 3 al 9 de febrero,day_day_month_range,high,1,20/01/2026 10:25
+Buenas noches quisiera saber que autos tiene disponible (que tengan motor 1.4 o 1.6 en lo posible) y cuánto me saldría el alquiler del 4/2 al 9/2,2026-02-04,2026-02-09,del 4/2 al 9/2,slash_range,high,1,21/01/2026 01:37
+"Buenos días te escribí x Messenger. Podrías pasarme el precio x día de alguno económico? 
+Sería del 7 al 18 de febrero",2026-02-07,2026-02-18,del 7 al 18 de febrero,day_day_month_range,high,1,02/02/2026 10:46
+"Buenas tardes, qué tal? 
+Tendrán disponibilidad de alquiler para el 9/2 hasta 15/2 ?",2026-02-09,2026-02-15, 9/2 hasta 15/2,slash_range,high,1,15/01/2026 13:49
+Hola buenas tardes?? Me requisitos  para poder alquilar? Y me pasarías los precios  del día 11 al 16 de febrero! Gracias,2026-02-11,2026-02-16, 11 al 16 de febrero,day_day_month_range,high,1,12/01/2026 13:22
+Hola quiero averiguar precio de alquiler desde el 11/2 al 19/2 y requisitos,2026-02-11,2026-02-19, 11/2 al 19/2,slash_range,high,1,08/01/2026 04:32
+"Hola buenas tardes, ando buscando costo para la semana de carnaval, sería del viernes 13 al 20 de febrero.",2026-02-13,2026-02-20, 13 al 20 de febrero,day_day_month_range,high,1,21/01/2026 14:25
+"Buenas como están quería consultar precio para 13 / 14 y 15 de febrero, de algo chico económico sería un viajecito a atlantida",2026-02-14,2026-02-15, 14 y 15 de febrero,day_day_month_range,high,1,19/01/2026 20:10
+Vehículo para el 14 al 17 de febrero,2026-02-14,2026-02-17, 14 al 17 de febrero,day_day_month_range,high,1,11/01/2026 22:32
+Buenas noches quisiera saber cuanto me saldria alquilar un auto del 15 al 19 de febrero,2026-02-15,2026-02-19,del 15 al 19 de febrero,day_day_month_range,high,1,11/02/2026 21:00
+Hola buenos días! Quisiera saber si cuentan con unidades disponibles desde el 16 al 26 de febrero. Y que condiciones tienen. Muchas gracias,2026-02-16,2026-02-26, 16 al 26 de febrero,day_day_month_range,high,1,13/02/2026 09:13
+"Hola buenas noches 
+Estoy interesado en alquilar desde el 17 al 20 de febrero 
+Quisiera saber si tenes disponibilidad y precio",2026-02-17,2026-02-20, 17 al 20 de febrero,day_day_month_range,high,1,04/02/2026 23:20
+Buenos dias quisiera información para alquilar un auto desde el 21/02 al 28/02 costos y requisitos xfavor,2026-02-21,2026-02-28, 21/02 al 28/02,slash_range,high,1,22/01/2026 13:19
+"Hola! 😊
+Quería solicitar cotización por el alquiler de un auto del 21 de febrero al 1 de marzo y aprovechar para consultarles algunas cosas:
+	•	¿Qué requisitos y documentación piden? Tengo 1 año de antigüedad con la libreta de conducir.
+	•	¿Solicitan garantía o depósito?
+	•	En caso de pedir garantía: ¿es con tarjeta de crédito? ¿De cuánto sería el monto aproximado?
+	•	¿Aceptan tarjeta de crédito como medio de pago del alquiler? ¿Se puede pagar en cuotas?
+	•	¿El kilometraje es libre?
+	•	Si quisiera sumar un conductor adicional, ¿qué costo tiene?
+	•	¿Hay gastos extra a tener en cuenta (por ejemplo, limpieza al devolverlo)?
+	•	¿El vehículo se entrega con el tanque lleno?
+
+Quedo atenta, ¡muchas gracias!",2026-02-21,2026-03-01,del 21 de febrero al 1 de marzo,day_month_range,high,1,30/01/2026 11:13
+Hola como estas. Quería saber como es para arquilar un auto del 3 al 6 de marzo,2026-03-03,2026-03-06,del 3 al 6 de marzo,day_day_month_range,high,1,08/01/2026 11:04
+alquiler de coche del 6 al 8 de marzo,2026-03-06,2026-03-08,del 6 al 8 de marzo,day_day_month_range,high,1,25/02/2026 20:43
+"Buen día , quería saber si para el 7,8y9 de marzo tendrías algún auto disponible, y cual seria el precio. Gracias",2026-03-08,2026-03-09,8y9 de marzo,day_day_month_range,high,1,07/02/2026 10:03
+"Hola buen día, quería consultar x el alquiler de un auto del 13/03 al 16/03 .Gracias",2026-03-13,2026-03-16,del 13/03 al 16/03,slash_range,high,1,02/03/2026 10:52
+"Buenas! Qué tal? Quería consultar por el alquiler de un auto del 14/03 al 17/03. Si tienen disponibilidad, precio y requisitos. Muchas gracias",2026-03-14,2026-03-17,del 14/03 al 17/03,slash_range,high,1,06/03/2026 14:32
+alquiler de auto del 18/03 al 30/03,2026-03-18,2026-03-30,del 18/03 al 30/03,slash_range,high,1,16/03/2026 12:16
+requisitos para alquilar un auto por dos días (20 y 21 de marzo),2026-03-20,2026-03-21,20 y 21 de marzo,day_day_month_range,high,1,18/03/2026 14:52
+alquiler de vehículo automático del 23/03 al 30/03/2026,2026-03-23,2026-03-30,del 23/03 al 30/03/2026,slash_range,high,1,21/01/2026 11:24
+disponibilidad de vehículos del 23 al 31 de marzo de 2026,2026-03-23,2026-03-31,del 23 al 31 de marzo,day_day_month_range,high,1,23/03/2026 07:22
+Alquiler de auto sedán o SUV del 27/03 al 06/04 (requisitos y garantía),2026-03-27,2026-04-06,del 27/03 al 06/04,slash_range,high,1,05/03/2026 11:13
+Buenos días! Quisiera saber precio para alquilar un auto del 27/3 al 30/3? Gracias,2026-03-27,2026-03-30,del 27/3 al 30/3,slash_range,high,1,23/02/2026 12:54
+"¡Hola! Quiero más información
+Desde el 27/3 al 1/4",2026-03-27,2026-04-01, 27/3 al 1/4,slash_range,high,1,20/03/2026 20:56
+Hola buenas recién me dejaste tu número por fb. De donde sos? Del 30 de marzo al 1 de abril que tenes disponible que sea medio grande?,2026-03-30,2026-04-01,del 30 de marzo al 1 de abril,day_month_range,high,1,02/03/2026 21:55
+Hola que tal buen día consulta del 30/03 al 03/04 cuánto costEi,2026-03-30,2026-04-03,del 30/03 al 03/04,slash_range,high,1,16/03/2026 10:28
+alquiler de auto del 30 de marzo al 2 de abril,2026-03-30,2026-04-02,del 30 de marzo al 2 de abril,day_month_range,high,1,18/03/2026 01:52
+alquiler de auto del 30/03 al 01/04 y consulta sobre monto de seña,2026-03-30,2026-04-01,del 30/03 al 01/04,slash_range,high,1,24/03/2026 12:07
+"hola cómo estás?
+
+estamos averiguando para alquilar un auto del 30 de marzo al 6 de abril.
+me pasarías precio? gracias!!",2026-03-30,2026-04-06,del 30 de marzo al 6 de abril,day_month_range,high,1,12/01/2026 21:20
+¡Hola! Me gustaría conseguir más información para alquilar desde el 30/3 al 5/4,2026-03-30,2026-04-05, 30/3 al 5/4,slash_range,high,1,24/03/2026 15:33
+alquiler de suzuki alto del 1 al 5 de abril,2026-04-01,2026-04-05,del 1 al 5 de abril,day_day_month_range,high,1,31/03/2026 20:58
+¡Hola! Consulta por un vehículo del 1 al 5 de abril cuánto,2026-04-01,2026-04-05,del 1 al 5 de abril,day_day_month_range,high,1,24/03/2026 20:13
+"Buenas.
+Necesitaría alquilar un vehículo del 2 al 4 de Abril.
+Tienen algo económico?",2026-04-02,2026-04-04,del 2 al 4 de abril,day_day_month_range,high,1,30/03/2026 19:37
+"Hola buenas tardes como estas?
+Estoy buscando algún auto económico del 2 al 6 de abril 
+Tendrás algo disponible?",2026-04-02,2026-04-06,del 2 al 6 de abril,day_day_month_range,high,1,20/02/2026 16:09
+"Hola, cómo estás? Quería saber qué tienen disponible para el 2/4 al 4/4? Muchas gracias!",2026-04-02,2026-04-04, 2/4 al 4/4,slash_range,high,1,29/03/2026 17:53
+Buenas ! Tenes alguno disponible para el fin de semana del 3 al 5 de abril ?,2026-04-03,2026-04-05,del 3 al 5 de abril,day_day_month_range,high,1,25/03/2026 14:30
+Hola buenas tardes tenés algo para el 3 y 4 de abril,2026-04-03,2026-04-04, 3 y 4 de abril,day_day_month_range,high,1,25/03/2026 17:35
+alquiler de auto económico del 03/04 al 06/04,2026-04-03,2026-04-06,del 03/04 al 06/04,slash_range,high,1,31/03/2026 17:41
+"Hola buenas, tendrías alguno disponible desde el 10/4 al 12/4",2026-04-10,2026-04-12, 10/4 al 12/4,slash_range,high,1,07/04/2026 09:54
+"Hola, qué tal? Quisiera alquilar un auto del viernes 10 al domingo 12 de abril, quisiera saber qué precios se manejan. Gracias!",2026-04-10,2026-04-12, 10 al domingo 12 de abril,day_day_month_range,high,1,31/03/2026 16:14
+Buenas tardes. Quiero un auto económico con el que pueda ir al Chuy del 11 al 14 de abril,2026-04-11,2026-04-14,del 11 al 14 de abril,day_day_month_range,high,1,22/03/2026 18:54
+Vehículo 7 plazas (13 al 17 de abril),2026-04-13,2026-04-17,13 al 17 de abril,day_day_month_range,high,1,10/01/2026 23:10
+Cuanto sale alquilar un mes auto automatico . Del 20 de abril al 20 de Mayo ?,2026-04-20,2026-05-20,del 20 de abril al 20 de mayo,day_month_range,high,1,08/04/2026 19:30
+Reserva online · Chevrolet Corsa 2 (2026-04-28 → 2026-04-30),2026-04-28,2026-04-30,2026-04-28 → 2026-04-30,iso_range,high,1,25/04/2026 19:19
+"Hola, me podrías pasar info sería del 30/4 al 4/5",2026-04-30,2026-05-04,del 30/4 al 4/5,slash_range,high,1,15/04/2026 12:54
+Necesito alquilar auto económico por 15 días desde el 4 de mayo al 19 de mayo,2026-05-04,2026-05-19, 4 de mayo al 19 de mayo,day_month_range,high,1,15/04/2026 23:29
+Reserva online · Dodge Journey  (2026-05-05 → 2026-05-24),2026-05-05,2026-05-24,2026-05-05 → 2026-05-24,iso_range,high,1,25/04/2026 18:56
